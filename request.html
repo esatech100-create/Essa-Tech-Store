@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طلب إنشاء موقع أو تطبيق | EsaTech — عيسى تك</title>
+<meta name="description" content="اقترح فكرة موقع أو تطبيق، أو اطلب خدمة إنشاء موقع أو متجر أو تطبيق من EsaTech — عيسى تك.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef">
+<script src="theme-init.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div id="site-header"></div>
+<main id="main">
+<div class="container">
+  <div class="page-head">
+    <h1>طلب إنشاء موقع أو تطبيق</h1>
+    <p>عندك فكرة أو نشاط تحتاج له حضورًا رقميًا؟ أخبرنا بما تريد وسنرد عليك.</p>
+  </div>
+
+  <section class="svc-tracks">
+    <article class="panel"><span class="svc-ico" data-i="app"></span><h2>اقترح فكرتك</h2>
+      <p class="pre">لديك فكرة تطبيق أو موقع عام؟ أرسلها لنا. ندرس الفكرة، وإن كانت تستحق الدراسة والتنفيذ نعمل عليها وننفذها نحن، ثم نعرضها في المتجر.</p></article>
+    <article class="panel"><span class="svc-ico" data-i="globe"></span><h2>اطلب خدمة</h2>
+      <p class="pre">تحتاج موقعًا أو تطبيقًا أو متجرًا شخصيًا أو خاصًا بنشاطك التجاري؟ نصممه وننفذه لك بحسب احتياجك.</p></article>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>ما الذي يمكننا تنفيذه</h2></div>
+    <ul class="svc-list">
+      <li><strong>موقع تعريفي</strong><span>لشخص أو نشاط أو شركة.</span></li>
+      <li><strong>متجر إلكتروني</strong><span>شخصي أو لنشاط تجاري.</span></li>
+      <li><strong>تطبيق ويب</strong><span>أداة أو نظام يعمل من المتصفح.</span></li>
+      <li><strong>موقع أو منصة عامة</strong><span>مثل فكرة تقترحها وتستحق التنفيذ.</span></li>
+      <li><strong>أدوات وألعاب</strong><span>مشاريع صغيرة مخصصة.</span></li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>كيف نصمم وكيف نتعامل معك</h2></div>
+    <div class="about-points">
+      <div><span class="svc-ico" data-i="phone"></span><strong>للهاتف أولًا</strong><span>تصميم مريح على الجوال وعلى الحاسوب بنفس الجودة.</span></div>
+      <div><span class="svc-ico" data-i="spark"></span><strong>بسيط وسريع</strong><span>واجهة هادئة بلا ازدحام، وأداء خفيف.</span></div>
+      <div><span class="svc-ico" data-i="grow"></span><strong>قابل للتوسع</strong><span>بنية تسمح بإضافة المحتوى وتطوير المشروع لاحقًا.</span></div>
+    </div>
+    <ol class="steps">
+      <li><b>1</b><span><strong>ترسل طلبك</strong> بفكرتك أو احتياجك.</span></li>
+      <li><b>2</b><span><strong>ندرس الطلب</strong> ونتأكد من وضوحه وجدواه.</span></li>
+      <li><b>3</b><span><strong>نرد عليك</strong> برأينا وبما يمكن تنفيذه.</span></li>
+      <li><b>4</b><span><strong>ننفذ ونسلّم</strong> مع متابعة معك حتى الرضا.</span></li>
+    </ol>
+  </section>
+
+  <section class="section" id="form-section">
+    <div class="section-head"><h2>أرسل طلبك</h2></div>
+    <form class="panel req-form" id="req-form" novalidate>
+      <label>نوع الطلب
+        <select id="r-type" class="select">
+          <option>اقتراح فكرة تطبيق</option><option>اقتراح فكرة موقع عام</option><option>موقع تعريفي</option>
+          <option>متجر إلكتروني</option><option>تطبيق ويب</option><option>أخرى</option>
+        </select></label>
+      <label>الاسم <input id="r-name" class="field" type="text" autocomplete="name" maxlength="80"></label>
+      <label>وصف الفكرة أو الاحتياج <textarea id="r-desc" class="field" rows="5" maxlength="1500" placeholder="اشرح ما تريده باختصار: الهدف، الجمهور، وأي أمثلة تعجبك."></textarea></label>
+      <p class="form-err" id="r-err" role="alert" hidden></p>
+      <div class="d-actions">
+        <button class="btn btn-primary" type="button" id="r-wa">إرسال عبر واتساب</button>
+        <button class="btn btn-secondary" type="button" id="r-mail">إرسال عبر البريد</button>
+      </div>
+      <p class="muted" style="font-size:13px">لا نحفظ ما تكتبه هنا؛ يُفتح تطبيق واتساب أو البريد برسالة جاهزة لتراجعها وترسلها بنفسك.</p>
+    </form>
+  </section>
+</div>
+</main>
+<div id="site-footer"></div>
+<script type="module" src="request.js"></script>
+</body>
+</html>

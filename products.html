@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المشاريع | EsaTech — عيسى تك</title>
+<meta name="description" content="تصفّح المواقع والألعاب والتطبيقات والأدوات الرقمية من تطوير EsaTech، وجرّب ما يناسبك ثم نزّله بسهولة.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef">
+<script src="theme-init.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div id="site-header"></div>
+<main id="main">
+<div class="container">
+  <div class="page-head"><h1>المشاريع</h1><p>ابحث أو تصفّح حسب التصنيف.</p></div>
+  <div class="toolbar">
+    <div class="search-form">
+      <span class="s-ico" id="s-ico"></span>
+      <input class="search-input" id="search" type="search" placeholder="ابحث في المشاريع" aria-label="ابحث في المشاريع" autocomplete="off">
+      <button class="clear-q" id="clear-q" type="button" aria-label="مسح البحث" hidden>✕</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="التصنيفات"></div>
+  </div>
+  <div class="subbar">
+    <span class="result-count" id="result-count" aria-live="polite"></span>
+    <span id="flags" class="flags" role="group" aria-label="تصفية إضافية"></span>
+    <select class="select" id="sort" aria-label="الترتيب">
+      <option value="new">الأحدث أولًا</option><option value="old">الأقدم أولًا</option><option value="name">حسب الاسم</option>
+    </select>
+    <button class="btn btn-ghost" id="reset" type="button" hidden>إزالة الفلاتر</button>
+  </div>
+  <div class="list" id="grid" aria-live="polite"></div>
+</div>
+<script type="module">
+import { icon, ICONS } from './common.js';
+document.getElementById('s-ico').append(icon(ICONS.search));
+document.getElementById('clear-q').replaceChildren(icon(ICONS.close));
+</script>
+</main>
+<div id="site-footer"></div>
+<script type="module" src="products.js"></script>
+</body>
+</html>
